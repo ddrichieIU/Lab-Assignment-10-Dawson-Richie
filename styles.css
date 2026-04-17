@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#student-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#student-container div {
+  background: white;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#student-container h2 {
+  margin: 0 0 8px 0;
+}
+
+#student-container p {
+  margin: 4px 0;
+  color: #555;
+}
